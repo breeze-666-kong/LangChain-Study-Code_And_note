@@ -67,7 +67,7 @@ chatLLM = ChatTongyi(
 
 练习:导入zhipuAI
 
-![image-20260516092753688](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516092753688.png)
+![image-20260516092753688](./assets/image-20260516092753688.png)
 
 ```python
 from langchain_community.chat_models import ChatZhipuAI
@@ -89,7 +89,7 @@ result = chat.invoke(messages)
 print(result.content)
 ```
 
-![image-20260516094237274](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516094237274.png)
+![image-20260516094237274](./assets/image-20260516094237274.png)
 
 ## Ollama本地大模型部署
 
@@ -101,7 +101,7 @@ print(result.content)
 
 在下载ollama中调出控制台
 
-![image-20260516101710990](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516101710990.png)
+![image-20260516101710990](./assets/image-20260516101710990.png)
 
 ollama run "模型名"
 
@@ -121,7 +121,7 @@ model= ChatOllama(base_url="http://127.0.0.1:11434", model="qwen:4b",reasoning= 
 print(model.invoke("你能干什么").content)
 ```
 
-![image-20260516101853726](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516101853726.png)
+![image-20260516101853726](./assets/image-20260516101853726.png)
 
 注意文件名不要冲突
 
@@ -131,7 +131,7 @@ print(model.invoke("你能干什么").content)
 
 **同步异步**
 
-![image-20260516113908166](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516113908166.png)
+![image-20260516113908166](./assets/image-20260516113908166.png)
 
 **普通调用有两种同步和异步**
 
@@ -308,7 +308,7 @@ if __name__ == "__main__":
     asyncio.run(async_batch_call())
 ```
 
-### **注意!!!!**![image-20260516115729844](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516115729844.png)
+### **注意!!!!**![image-20260516115729844](./assets/image-20260516115729844.png)
 
 astream不需要await,因为astream返回值是一个异步生成器但是必须使用必须使用 async for遍历!!!!
 
@@ -331,7 +331,7 @@ astream不需要await,因为astream返回值是一个异步生成器但是必须
 
 **AI使用的工具ToolMessage(v1.0)/FunctionMessage(v0.3)**
 
-![image-20260516133123815](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260516133123815.png)
+![image-20260516133123815](./assets/image-20260516133123815.png)
 
 #### 提示词模板
 

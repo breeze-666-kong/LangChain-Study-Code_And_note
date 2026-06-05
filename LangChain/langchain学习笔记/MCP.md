@@ -32,7 +32,7 @@ STDIO(标准输入/输出):支持标准输入和输出流进行通信，主要�
 
 SSE (Server-Sent Events):流式输出,支持使用 HTTP POST 请求进行服务器到客户端流式处理，以实现客户端到服务器的通信(大部分对外)
 
-![image-20260522081641006](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260522081641006.png)
+![image-20260522081641006](./assets/image-20260522081641006.png)
 
 ## 案例
 

@@ -14,7 +14,7 @@ Agent 是一个决策引擎:
 
 **Agent 的核心是 推理 + 行动（Reason + Act），也就是 ReAct 模式**
 
-![image-20260522113054169](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260522113054169.png)
+![image-20260522113054169](./assets/image-20260522113054169.png)
 
 大部分智能体主要是由大模型,工具.提示词组合成智能体
 

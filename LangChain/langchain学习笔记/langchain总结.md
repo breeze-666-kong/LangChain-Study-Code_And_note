@@ -67,7 +67,7 @@ load_dotenv(encoding='utf-8',override=True)
 
 在大模型中可以使用**ChatOpenAI**和**init_chat_model**来调用大模型区别如下               ↓↓↓
 
-![image-20260526143620068](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260526143620068.png)
+![image-20260526143620068](./assets/image-20260526143620068.png)
 
 # 2.Model I/O (大模型接口)
 
@@ -83,11 +83,11 @@ Model I/O三件套:输入,处理,输出.
 
 langchain中将大模型分为以下几种↓↓↓↓↓↓
 
-![image-20260526144739533](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260526144739533.png)
+![image-20260526144739533](./assets/image-20260526144739533.png)
 
 使用init_chat_model会有几种参数,使用其他的也有一些关键的如model,api_key,temperature之类的(除ollama本地部署的)
 
-![image-20260526144855071](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260526144855071.png)
+![image-20260526144855071](./assets/image-20260526144855071.png)
 
 大模型返回的是一个**AIMessage对象**
 
@@ -111,7 +111,7 @@ model= ChatOllama(base_url="http://127.0.0.1:11434", model="qwen:4b",reasoning= 
 
 四大角色:将消息分为不同角色（如用户、助手、系统等），设置功能边界，增强交互的复杂性和上下文感知能力
 
-系统提示词**SystemMessage**:为AI设定角色↓↓↓↓↓↓![image-20260526150038176](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260526150038176.png)
+系统提示词**SystemMessage**:为AI设定角色↓↓↓↓↓↓![image-20260526150038176](./assets/image-20260526150038176.png)
 
 人类消息HumanMessage指人类提出来的问题
 
@@ -193,7 +193,7 @@ async def async_batch_call():
         print(f"问题{q}\n回答{r.content}\n===========================")
 ```
 
-![image-20260526151331186](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260526151331186.png)
+![image-20260526151331186](./assets/image-20260526151331186.png)
 
 ## PromptTemplate提示词模板
 
@@ -524,7 +524,7 @@ logger.info(f"最终结果111:{result1}")
 
 常用消息记忆组件
 
-![image-20260518155501532](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260518155501532.png)
+![image-20260518155501532](./assets/image-20260518155501532.png)
 
 更推荐Redis和Elasticsearch
 
@@ -590,15 +590,15 @@ while True:
 
 泳道图
 
-![image-20260518220333933](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260518220333933.png)
+![image-20260518220333933](./assets/image-20260518220333933.png)
 
 使用案例看langchain中的工具调用
 
 # 9.向量化和向量数据库
 
-![image-20260519084912111](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519084912111.png)
+![image-20260519084912111](./assets/image-20260519084912111.png)
 
-![image-20260519084940028](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519084940028.png)
+![image-20260519084940028](./assets/image-20260519084940028.png)
 
 ## 向量数据库
 
@@ -628,7 +628,7 @@ for res in results:
 
 **为什么要使用Document对象?**
 
-![image-20260519102309613](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519102309613.png)
+![image-20260519102309613](./assets/image-20260519102309613.png)
 
 doc是一个装满Document对象的列表
 
@@ -655,13 +655,13 @@ RAG技术就像给AI大模型装上了**「实时百科大脑」**，为了让�
 
 #### 索引
 
-![image-20260519155736761](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155736761.png)
+![image-20260519155736761](./assets/image-20260519155736761.png)
 
-![image-20260519155742106](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155742106.png)
+![image-20260519155742106](./assets/image-20260519155742106.png)
 
 #### 检索
 
-![image-20260519155918833](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155918833.png)
+![image-20260519155918833](./assets/image-20260519155918833.png)
 
 ## RAG标准流程(重点)
 
@@ -708,7 +708,7 @@ create_documents()：通过字符串列表创建Document对象
 
 #### 核心参数
 
-![image-20260519165711379](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519165711379.png)
+![image-20260519165711379](./assets/image-20260519165711379.png)
 
 案例代码查看langchain/检索增强生成RAG/RecursiveTestSplitter
 
@@ -742,7 +742,7 @@ STDIO(标准输入/输出):支持标准输入和输出流进行通信，主要�
 
 SSE (Server-Sent Events):流式输出,支持使用 HTTP POST 请求进行服务器到客户端流式处理，以实现客户端到服务器的通信(大部分对外)
 
-![image-20260522081641006](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260522081641006.png)
+![image-20260522081641006](./assets/image-20260522081641006.png)
 
 案例代码请看langchain/MCP
 
@@ -760,6 +760,6 @@ Agent 是一个决策引擎:
 
 **Agent 的核心是 推理 + 行动（Reason + Act），也就是 ReAct 模式**
 
-![image-20260522113054169](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260522113054169.png)
+![image-20260522113054169](./assets/image-20260522113054169.png)
 
 大部分智能体主要是由**大模型,工具.提示词**组合成智能体

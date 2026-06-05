@@ -37,7 +37,7 @@ model= init_chat_model(
 print(model.invoke("你是谁").content)
 ```
 
-![image-20260515150254106](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260515150254106.png)
+![image-20260515150254106](./assets/image-20260515150254106.png)
 
 使用阿里云同样的道理去阿里云官网拷贝api_key和网址
 
@@ -73,4 +73,4 @@ load_dotenv(encoding='utf-8',override=True)
 
 2.nit_chat_model与ChatOpenAI的不同在于是否需要提供者(model_provider)
 
-![image-20260515170711315](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260515170711315.png)
+![image-20260515170711315](./assets/image-20260515170711315.png)

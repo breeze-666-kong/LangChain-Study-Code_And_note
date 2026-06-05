@@ -16,17 +16,17 @@ RAG技术就像给AI大模型装上了「实时百科大脑」，为了让大模
 
 **通俗来讲就是把文档切成一块一块存入库中**
 
-![image-20260519155736761](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155736761.png)
+![image-20260519155736761](./assets/image-20260519155736761.png)
 
-![image-20260519155742106](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155742106.png)
+![image-20260519155742106](./assets/image-20260519155742106.png)
 
 #### 检索
 
 **通过用户提问在库中,对比相似度查找资料,对着资料回答**
 
-![image-20260519155918833](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155918833.png)
+![image-20260519155918833](./assets/image-20260519155918833.png)
 
-![image-20260519155907756](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519155907756.png)
+![image-20260519155907756](./assets/image-20260519155907756.png)
 
 ## RAG标准流程(重点)
 
@@ -95,7 +95,7 @@ create_documents()：通过字符串列表创建Document对象
 
 #### 核心参数
 
-![image-20260519165711379](C:\Users\Administrator\AppData\Roaming\Typora\typora-user-images\image-20260519165711379.png)
+![image-20260519165711379](./assets/image-20260519165711379.png)
 
 使用split_text()方法进行文本分割
 
